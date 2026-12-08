@@ -22,10 +22,7 @@ boxplot(zfish$Weight)
 
 heads(zfish)
 
-#There are outliers in this shit
-#dixon's q test to exclude
-#Fuck this
-
+#dixon's q test to exclude outliers
 
 # independent 2-group t-test
 t.test(y~x) # where y is numeric and x is a binary factor
